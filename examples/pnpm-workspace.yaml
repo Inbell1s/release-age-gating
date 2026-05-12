@@ -1,0 +1,7 @@
+# pnpm: minutes (7 days = 10080)
+minimumReleaseAge: 10080
+
+# Optional: trust a few fast-moving packages with no cooldown.
+# minimumReleaseAgeExclude:
+#   - webpack
+#   - react

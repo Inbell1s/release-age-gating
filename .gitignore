@@ -1,0 +1,12 @@
+# Stray test artifacts (the test harness writes to /tmp, but if someone
+# runs it without a tmp dir, these may appear locally).
+.npmrc.bak
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+
+# Editor / OS noise
+.DS_Store
+.idea/
+.vscode/

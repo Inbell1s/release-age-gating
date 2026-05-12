@@ -1,0 +1,3 @@
+# Drop into ~/.config/uv/uv.toml for global, or use [tool.uv]
+# inside pyproject.toml for per-project.
+exclude-newer = "7 days"

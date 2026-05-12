@@ -1,0 +1,3 @@
+# bun: seconds (7 days = 604800)
+[install]
+minimumReleaseAge = 604800
